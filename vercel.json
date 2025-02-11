@@ -4,5 +4,10 @@
       "path": "/api/generate-idea",
       "schedule": "0 12 * * *"
     }
-  ]
-} 
+  ],
+  "functions": {
+    "api/generate-idea/route.ts": {
+      "maxDuration": 60
+    }
+  }
+}
